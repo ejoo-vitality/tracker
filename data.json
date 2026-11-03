@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "Updated Fri, Oct 30 · 10:30 AM PT · FedEx refreshed (2 batches); Slack (Sunwin + Vitality, fedex/tracking/awb/sent) scanned; Gmail (404 cleared on 1st retry) scanned. 3 new packages: DGJ0118 jersey hand feel + gingham to Alexa/Denver (879461712343, ships 10/31), DGJ0120 marketing samples to Julia (879461309975) + Alexandra/Toronto (879461433858). Delivered: SS0008 baby tee XS to Taylor (879191691357, 10/29). No Alexa/Denver-only sample parcel beyond expected; Nov 4 shift per Alexa continuing, no new recipient/address mappable. 871460853886 skipped; UPS/DHL not re-checked. Older 6/2, 7/24 & 8/5 parcels still no real update. SF Express strike offs pending FedEx #.",
+  "lastUpdated": "Updated Tue, Nov 3 · 12:10 PM PT · FedEx refreshed (2 batches); Slack (Sunwin + Vitality, fedex/tracking/awb/sent) scanned; Gmail (404 cleared on 1st retry) scanned, nothing new. NEW: first Alexa/Denver-only sample parcel seen — Sunwin 879622378826 (SW0085 PP, SW0091 TOP, SW0087 PP, bust pad) goes to Alexa only, no Esther/Taylor copy. DGJ0118/0128 samples (879630936364 Alexa, 879631075400 Esther, 879631288303 Taylor) still triplicated, ship 11/4. New recipient/address: none unmapped. Delivered 11/2: DGJ0118 jersey/gingham (Alexa), DGJ0120 marketing (Julia, Alexandra/Toronto), proto samples Alexa+Esther. 17-carton Nurse & Pump Bra bulk 879513867961 label created. 871460853886 skipped; UPS/DHL not re-checked. 6/2 & 8/5 parcels still \"Delivery updated\", 7/24 still label only.",
   "groups": [
     {
-      "title": "DGJ — DGJ0118 jersey hand feel + gingham round 2 (Alexa/Denver)",
+      "title": "DGJ — DGJ0118/0128 Cloud II samples (Alexa/Denver, Esther, Taylor)",
       "packages": [
         {
           "isDupCompanion": false,
@@ -15,11 +15,238 @@
           "etaType": "eta",
           "recipient": "alexa",
           "vendor": "DGJ",
+          "trackingNumber": "879630936364",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "routeText": "Dongguan → Denver, CO · Ships 11/4/26 · #dgj-0118-cloud-spring",
+          "etaText": "Fri, Nov 6",
+          "items": [
+            {
+              "text": "DGJ0118 CLOUD II V PLUNGE BRA, size XS & S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "DGJ0118 CLOUD II CONTOUR BRA, size XS & S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "DGJ0118 CLOUD II CRUSH BLOCK TANK, size XS & S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "DGJ0118 CLOUD II BLOCK TANK, size XS & S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "DGJ0128 CLOUD II BOUND BRA, size XS & S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "DGJ0128 CLOUD II BOUND TANK, size XS & S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Red Rally Stripe Cloud II Classic Bra, size S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Red Rally Stripe Cloud II Pant, size S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Cotton Cloud II Pant, size S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Cloud II Straight Leg Pant 31\", size S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Cloud II Straight Leg Pant 33 1/2\", size S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Cloud II Straight Leg Pant 36\", size S (stage not specified)",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "isDupCompanion": true,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": true,
+          "status": "onway",
+          "statusLabel": "In Transit",
+          "etaType": "eta",
+          "recipient": "esther",
+          "vendor": "DGJ",
+          "trackingNumber": "879631075400",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Esther",
+          "routeText": "Dongguan → El Cerrito, CA · Ships 11/4/26 · #dgj-0118-cloud-spring",
+          "etaText": "Fri, Nov 6",
+          "items": [
+            {
+              "text": "Red Rally Stripe Cloud II Classic Bra, size S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Red Rally Stripe Cloud II Pant, size S (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Cotton Cloud II Pant, size S (stage not specified)",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "isDupCompanion": true,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": true,
+          "status": "onway",
+          "statusLabel": "In Transit",
+          "etaType": "eta",
+          "recipient": "taylor",
+          "vendor": "DGJ",
+          "trackingNumber": "879631288303",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Taylor",
+          "routeText": "Dongguan → Castle Rock, CO · Ships 11/4/26 · #dgj-0118-cloud-spring",
+          "etaText": "Fri, Nov 6",
+          "items": [
+            {
+              "text": "Red Rally Stripe Cloud II Classic Bra, size XS (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Red Rally Stripe Cloud II Pant, size XS (stage not specified)",
+              "tags": []
+            },
+            {
+              "text": "Cotton Cloud II Pant, size XS (stage not specified)",
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sunwin — SW0085 / SW0091 / SW0087 samples + bust pad (Alexa/Denver only)",
+      "packages": [
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": true,
+          "status": "onway",
+          "statusLabel": "In Transit",
+          "etaType": "eta",
+          "recipient": "alexa",
+          "vendor": "SW",
+          "trackingNumber": "879622378826",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Alexa",
+          "routeText": "Shanghai → Denver, CO · Ships 11/3/26 · #sunwin-general",
+          "etaText": "Wed, Nov 4",
+          "items": [
+            {
+              "text": "SW0085 DAYDREAM LOOP TANK, PP sample, size XS & S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "SW0091 PULSE HUE PANT, PULSE HUE VOLLEY SHORT & PULSE KEYHOLE TANK, TOP samples, size S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "Improved bust pad with thinner edge for approval",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "SW0087 MEN'S MARSHMALLOW ZIP JACKET, PP sample, size XL (confirm effect without front tape)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DGJ — DGJ0120 Cloud II Nurse & Pump Bra bulk (17 cartons)",
+      "packages": [
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": true,
+          "status": "label",
+          "statusLabel": "Label Created",
+          "etaType": "tba",
+          "recipient": "other",
+          "vendor": "DGJ",
+          "trackingNumber": "879513867961",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "routeText": "City of Industry, CA → American Fork, UT · #dgj-logistics",
+          "etaText": "TBA",
+          "items": [
+            {
+              "text": "DGJ0120 Cloud II Nurse & Pump Bra, 17 cartons (multi-piece, FedEx Ground)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DGJ — DGJ0118 jersey hand feel + gingham round 2 (Alexa/Denver)",
+      "packages": [
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
+          "recipient": "alexa",
+          "vendor": "DGJ",
           "trackingNumber": "879461712343",
           "vendorLabel": "DGJ",
           "recipientLabel": "Alexa",
           "routeText": "Dongguan → Denver, CO · Ships 10/31/26 · #dgj-0118-cloud-spring",
-          "etaText": "Tue, Nov 3",
+          "etaText": "Delivered Mon, Nov 2",
           "items": [
             {
               "text": "DGJ0118 jersey hand feel cutting + gingham round 2",
@@ -42,17 +269,17 @@
           "carrier": "FedEx",
           "contentsLabel": "Contents:",
           "note": "",
-          "isNew": true,
-          "status": "onway",
-          "statusLabel": "In Transit",
-          "etaType": "eta",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
           "recipient": "other",
           "vendor": "DGJ",
           "trackingNumber": "879461309975",
           "vendorLabel": "DGJ",
           "recipientLabel": "Julia",
           "routeText": "Dongguan · Ships 10/31/26 · #dgj-marketing-samples · Gmail/Slack",
-          "etaText": "Mon, Nov 2",
+          "etaText": "Delivered Mon, Nov 2",
           "items": [
             {
               "text": "DGJ0120 CLOUD II NURSE & PUMP BRA marketing samples (to Julia)",
@@ -70,17 +297,17 @@
           "carrier": "FedEx",
           "contentsLabel": "Contents:",
           "note": "",
-          "isNew": true,
-          "status": "onway",
-          "statusLabel": "In Transit",
-          "etaType": "eta",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
           "recipient": "other",
           "vendor": "DGJ",
           "trackingNumber": "879461433858",
           "vendorLabel": "DGJ",
           "recipientLabel": "Alexandra",
           "routeText": "Dongguan → Toronto, ON · Ships 10/31/26 · #dgj-marketing-samples",
-          "etaText": "Wed, Nov 4",
+          "etaText": "Delivered Mon, Nov 2",
           "items": [
             {
               "text": "DGJ0120 CLOUD II NURSE & PUMP BRA marketing samples (to Alexandra)",
@@ -104,16 +331,16 @@
           "contentsLabel": "Contents:",
           "note": "",
           "isNew": false,
-          "status": "onway",
-          "statusLabel": "In Transit",
-          "etaType": "eta",
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
           "recipient": "esther",
           "vendor": "SS",
           "trackingNumber": "879397456055",
           "vendorLabel": "SS",
           "recipientLabel": "Esther",
           "routeText": "Dongguan → El Cerrito, CA · Shipped 10/29/26 · #ss-0008-sportlite-midi-tee-labor-day",
-          "etaText": "Mon, Nov 2",
+          "etaText": "Delivered Mon, Nov 2",
           "items": [
             {
               "text": "SS0008 SPORTLITE MIDI TEE (new baby tee sample), size S",
@@ -207,16 +434,16 @@
           "contentsLabel": "Contents:",
           "note": "",
           "isNew": false,
-          "status": "onway",
-          "statusLabel": "In Transit",
-          "etaType": "eta",
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
           "recipient": "alexa",
           "vendor": "DGJ",
           "trackingNumber": "879335188455",
           "vendorLabel": "DGJ",
           "recipientLabel": "Alexa",
           "routeText": "Dongguan City → Denver, CO · Shipped 10/29/26 · #dgj-0118-cloud-spring",
-          "etaText": "Mon, Nov 2",
+          "etaText": "Delivered Mon, Nov 2",
           "items": [
             {
               "text": "DGJ0118 Cloud Spring samples (sent with Kayla's proto samples; contents/stage not specified)",
@@ -230,16 +457,16 @@
           "contentsLabel": "Contents:",
           "note": "",
           "isNew": false,
-          "status": "onway",
-          "statusLabel": "In Transit",
-          "etaType": "eta",
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
           "recipient": "esther",
           "vendor": "DGJ",
           "trackingNumber": "879335585928",
           "vendorLabel": "DGJ",
           "recipientLabel": "Esther",
           "routeText": "Dongguan City → El Cerrito, CA · Shipped 10/29/26 · #dgj-0118-cloud-spring",
-          "etaText": "Mon, Nov 2",
+          "etaText": "Delivered Mon, Nov 2",
           "items": [
             {
               "text": "DGJ0118 Cloud Spring samples (sent with Kayla's proto samples; contents/stage not specified)",
@@ -435,39 +662,6 @@
       ]
     },
     {
-      "title": "Honggang (HG) — lab dips (Oct 23)",
-      "packages": [
-        {
-          "recipient": "esther",
-          "vendor": "HG",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "879096356253",
-          "vendorLabel": "Honggang Textile",
-          "recipientLabel": "Esther",
-          "statusLabel": "Delivered",
-          "routeText": "Fuzhou, CN → El Cerrito, CA · Shipped 10/23/26 · Gmail",
-          "etaType": "delivered",
-          "etaText": "Delivered Mon, Oct 26",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "HG lab dips (sent from Baogang office; contents not itemized)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        }
-      ]
-    },
-    {
       "title": "DGJ — Breeze Running Short W/ Liner samples (Oct 24)",
       "packages": [
         {
@@ -553,444 +747,6 @@
           ],
           "note": "",
           "isNew": false
-        }
-      ]
-    },
-    {
-      "title": "Sunwin — Parcels on 10/22: SW0085 PP samples, SW0078 TOP",
-      "packages": [
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "status": "delivered",
-          "statusLabel": "Delivered",
-          "etaType": "delivered",
-          "recipient": "alexa",
-          "vendor": "SW",
-          "trackingNumber": "879044579860",
-          "vendorLabel": "Sunwin",
-          "recipientLabel": "Alexa",
-          "routeText": "Shanghai → Denver, CO · Shipped 10/22/26 · #sunwin-general",
-          "etaText": "Delivered Mon, Oct 26",
-          "items": [
-            {
-              "text": "SW0078 OVERSIZED PUFFER VEST, TOP sample, size S",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "TOP"
-                }
-              ]
-            },
-            {
-              "text": "SW0085 DAYDREAM LOOP BRA & DAYDREAM DOUBLE CONTRAST PANT, PP samples, size S",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "status": "delivered",
-          "statusLabel": "Delivered",
-          "etaType": "delivered",
-          "recipient": "esther",
-          "vendor": "SW",
-          "trackingNumber": "879044709549",
-          "vendorLabel": "Sunwin",
-          "recipientLabel": "Esther",
-          "routeText": "Shanghai → El Cerrito, CA · Shipped 10/22/26 · #sunwin-general",
-          "etaText": "Delivered Fri, Oct 23",
-          "items": [
-            {
-              "text": "SW0085 DAYDREAM LOOP BRA & DAYDREAM DOUBLE CONTRAST PANT, PP samples, size S",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "status": "delivered",
-          "statusLabel": "Delivered",
-          "etaType": "delivered",
-          "recipient": "taylor",
-          "vendor": "SW",
-          "trackingNumber": "879044490677",
-          "vendorLabel": "Sunwin",
-          "recipientLabel": "Taylor",
-          "routeText": "Shanghai → Castle Rock, CO · Shipped 10/22/26 · #sunwin-general",
-          "etaText": "Delivered Mon, Oct 26",
-          "items": [
-            {
-              "text": "SW0085 DAYDREAM LOOP BRA & DAYDREAM DOUBLE CONTRAST PANT, PP samples, size XS",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            },
-            {
-              "text": "SW0078 PUFFER & BASIS, marketing samples, size XS",
-              "tags": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Sunwin — Marketing samples shipped 10/22 (Julia / Alexandra)",
-      "packages": [
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "status": "delivered",
-          "statusLabel": "Delivered",
-          "etaType": "delivered",
-          "recipient": "other",
-          "vendor": "SW",
-          "trackingNumber": "879039719518",
-          "vendorLabel": "Sunwin",
-          "recipientLabel": "Julia",
-          "routeText": "Shanghai → Costa Mesa, CA · Shipped 10/22/26 · #sw-marketing-samples",
-          "etaText": "Delivered Mon, Oct 26",
-          "items": [
-            {
-              "text": "Marketing samples (SW0078 / SW0079) for Julia",
-              "tags": []
-            }
-          ]
-        },
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "status": "delivered",
-          "statusLabel": "Delivered",
-          "etaType": "delivered",
-          "recipient": "other",
-          "vendor": "SW",
-          "trackingNumber": "879039808936",
-          "vendorLabel": "Sunwin",
-          "recipientLabel": "Alexandra",
-          "routeText": "Shanghai → Toronto, ON · Shipped 10/22/26 · #sw-marketing-samples",
-          "etaText": "Delivered Mon, Oct 26",
-          "items": [
-            {
-              "text": "Marketing samples (SW0078 / SW0079) for Alexandra",
-              "tags": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "DGJ — Samples, lab dips & strike offs (Oct 21)",
-      "packages": [
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "recipient": "alexa",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "trackingNumber": "878975900165",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Alexa (new office)",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Denver, CO · Shipped 10/22/26 · #dgj-0132-pulse-wild",
-          "etaType": "delivered",
-          "etaText": "Delivered Mon, Oct 26",
-          "items": [
-            {
-              "text": "Punch with Snow White color fastness report",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "Heathered Cloud II swatch + fabric swatch",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "Snow Polka Dot Cloud II strike offs",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "Cloud II lab dips (19-4054, 15-2218, 15-2215, 17-1009 TCX)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "recipient": "esther",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "trackingNumber": "878976139620",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Esther",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → El Cerrito, CA · Shipped 10/22/26 · #dgj-0132-pulse-wild",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Oct 23",
-          "items": [
-            {
-              "text": "Cloud II Slim Square Bra - DGJ0133, P1",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "Pulse Panel Volley Short - DGJ0132, P1",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "Pulse Panel Pant - DGJ0132, P1",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "Cloud II Pocket Pant - DGJ0115 ultrasonic bonding sample",
-              "tags": []
-            },
-            {
-              "text": "Pulse Panel Volley Short/Pant reference sample",
-              "tags": []
-            },
-            {
-              "text": "Snow Polka Dot Cloud II strike offs",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "Cloud II lab dips (4 colors)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "recipient": "taylor",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "trackingNumber": "878976269040",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Taylor",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Castle Rock, CO · Shipped 10/22/26 · #dgj-0132-pulse-wild",
-          "etaType": "delivered",
-          "etaText": "Delivered Mon, Oct 26",
-          "items": [
-            {
-              "text": "Cloud II Slim Square Bra - DGJ0133, P1",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "Pulse Panel Volley Short - DGJ0132, P1",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "Pulse Panel Pant - DGJ0132, P1",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "Snow Polka Dot Cloud II strike offs",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "Cloud II lab dips (4 colors)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "SS — SS0004 marketing samples (re-sent Oct 22)",
-      "packages": [
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "Multi-piece; original shipment was held & re-sent",
-          "isNew": false,
-          "recipient": "other",
-          "vendor": "SS",
-          "status": "delivered",
-          "trackingNumber": "878976507897",
-          "vendorLabel": "SS",
-          "recipientLabel": "Julia",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Costa Mesa, CA · Shipped 10/22/26 · #ss-0004-ultra-cozy-winter",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Oct 23",
-          "items": [
-            {
-              "text": "SS0004 marketing samples: women’s hoodie/jogger XS-3, S-3; men’s hoodie/jogger L-1, XL-1 (40 units)",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "MKT"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "recipient": "other",
-          "vendor": "SS",
-          "status": "delivered",
-          "trackingNumber": "878976885786",
-          "vendorLabel": "SS",
-          "recipientLabel": "Alexandra",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Toronto, ON · Shipped 10/22/26 · #ss-0004-ultra-cozy-winter",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Oct 23",
-          "items": [
-            {
-              "text": "SS0004 marketing samples (16 units)",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "MKT"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "isNew": false,
-          "recipient": "taylor",
-          "vendor": "SS",
-          "status": "delivered",
-          "trackingNumber": "878977062768",
-          "vendorLabel": "SS",
-          "recipientLabel": "Taylor",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Castle Rock, CO · Shipped 10/22/26 · #ss-0004-ultra-cozy-winter",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Oct 23",
-          "items": [
-            {
-              "text": "SS0004 marketing samples (8 units, Taylor & Steve)",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "MKT"
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -1197,39 +953,6 @@
           ],
           "note": "",
           "isNew": false
-        }
-      ]
-    },
-    {
-      "title": "DGJ — Cloud II samples, strike offs (Oct 6) + Fast Vessel bulk (Oct 6)",
-      "packages": [
-        {
-          "isNew": false,
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "contentsLabel": "Contents:",
-          "note": "",
-          "vendor": "DGJ",
-          "vendorLabel": "DGJ",
-          "recipient": "other",
-          "recipientLabel": "Audra",
-          "status": "delivered",
-          "statusLabel": "Delivered",
-          "trackingNumber": "878018490158",
-          "routeText": "City of Industry, CA → American Fork, UT · Label created · #dgj-logistics",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Oct 23",
-          "items": [
-            {
-              "text": "JJ26096006-56B bulk (Fast Vessel)",
-              "tags": [
-                {
-                  "type": "bulk",
-                  "label": "BULK"
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -1938,6 +1661,485 @@
     }
   ],
   "archivedGroups": [
+    {
+      "title": "Archived — rolled 11/3/26",
+      "packages": [
+        {
+          "recipient": "esther",
+          "vendor": "HG",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "879096356253",
+          "vendorLabel": "Honggang Textile",
+          "recipientLabel": "Esther",
+          "statusLabel": "Delivered",
+          "routeText": "Fuzhou, CN → El Cerrito, CA · Shipped 10/23/26 · Gmail",
+          "etaType": "delivered",
+          "etaText": "Delivered Mon, Oct 26",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "HG lab dips (sent from Baogang office; contents not itemized)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
+          "recipient": "alexa",
+          "vendor": "SW",
+          "trackingNumber": "879044579860",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Alexa",
+          "routeText": "Shanghai → Denver, CO · Shipped 10/22/26 · #sunwin-general",
+          "etaText": "Delivered Mon, Oct 26",
+          "items": [
+            {
+              "text": "SW0078 OVERSIZED PUFFER VEST, TOP sample, size S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "SW0085 DAYDREAM LOOP BRA & DAYDREAM DOUBLE CONTRAST PANT, PP samples, size S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
+          "recipient": "esther",
+          "vendor": "SW",
+          "trackingNumber": "879044709549",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Esther",
+          "routeText": "Shanghai → El Cerrito, CA · Shipped 10/22/26 · #sunwin-general",
+          "etaText": "Delivered Fri, Oct 23",
+          "items": [
+            {
+              "text": "SW0085 DAYDREAM LOOP BRA & DAYDREAM DOUBLE CONTRAST PANT, PP samples, size S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
+          "recipient": "taylor",
+          "vendor": "SW",
+          "trackingNumber": "879044490677",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Taylor",
+          "routeText": "Shanghai → Castle Rock, CO · Shipped 10/22/26 · #sunwin-general",
+          "etaText": "Delivered Mon, Oct 26",
+          "items": [
+            {
+              "text": "SW0085 DAYDREAM LOOP BRA & DAYDREAM DOUBLE CONTRAST PANT, PP samples, size XS",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "SW0078 PUFFER & BASIS, marketing samples, size XS",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
+          "recipient": "other",
+          "vendor": "SW",
+          "trackingNumber": "879039719518",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Julia",
+          "routeText": "Shanghai → Costa Mesa, CA · Shipped 10/22/26 · #sw-marketing-samples",
+          "etaText": "Delivered Mon, Oct 26",
+          "items": [
+            {
+              "text": "Marketing samples (SW0078 / SW0079) for Julia",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "etaType": "delivered",
+          "recipient": "other",
+          "vendor": "SW",
+          "trackingNumber": "879039808936",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Alexandra",
+          "routeText": "Shanghai → Toronto, ON · Shipped 10/22/26 · #sw-marketing-samples",
+          "etaText": "Delivered Mon, Oct 26",
+          "items": [
+            {
+              "text": "Marketing samples (SW0078 / SW0079) for Alexandra",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "trackingNumber": "878975900165",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa (new office)",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Denver, CO · Shipped 10/22/26 · #dgj-0132-pulse-wild",
+          "etaType": "delivered",
+          "etaText": "Delivered Mon, Oct 26",
+          "items": [
+            {
+              "text": "Punch with Snow White color fastness report",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "Heathered Cloud II swatch + fabric swatch",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "Snow Polka Dot Cloud II strike offs",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "Cloud II lab dips (19-4054, 15-2218, 15-2215, 17-1009 TCX)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "recipient": "esther",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "trackingNumber": "878976139620",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Esther",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → El Cerrito, CA · Shipped 10/22/26 · #dgj-0132-pulse-wild",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Oct 23",
+          "items": [
+            {
+              "text": "Cloud II Slim Square Bra - DGJ0133, P1",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "Pulse Panel Volley Short - DGJ0132, P1",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "Pulse Panel Pant - DGJ0132, P1",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "Cloud II Pocket Pant - DGJ0115 ultrasonic bonding sample",
+              "tags": []
+            },
+            {
+              "text": "Pulse Panel Volley Short/Pant reference sample",
+              "tags": []
+            },
+            {
+              "text": "Snow Polka Dot Cloud II strike offs",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "Cloud II lab dips (4 colors)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "recipient": "taylor",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "trackingNumber": "878976269040",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Taylor",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Castle Rock, CO · Shipped 10/22/26 · #dgj-0132-pulse-wild",
+          "etaType": "delivered",
+          "etaText": "Delivered Mon, Oct 26",
+          "items": [
+            {
+              "text": "Cloud II Slim Square Bra - DGJ0133, P1",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "Pulse Panel Volley Short - DGJ0132, P1",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "Pulse Panel Pant - DGJ0132, P1",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "Snow Polka Dot Cloud II strike offs",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "Cloud II lab dips (4 colors)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "Multi-piece; original shipment was held & re-sent",
+          "isNew": false,
+          "recipient": "other",
+          "vendor": "SS",
+          "status": "delivered",
+          "trackingNumber": "878976507897",
+          "vendorLabel": "SS",
+          "recipientLabel": "Julia",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Costa Mesa, CA · Shipped 10/22/26 · #ss-0004-ultra-cozy-winter",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Oct 23",
+          "items": [
+            {
+              "text": "SS0004 marketing samples: women’s hoodie/jogger XS-3, S-3; men’s hoodie/jogger L-1, XL-1 (40 units)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "MKT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "recipient": "other",
+          "vendor": "SS",
+          "status": "delivered",
+          "trackingNumber": "878976885786",
+          "vendorLabel": "SS",
+          "recipientLabel": "Alexandra",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Toronto, ON · Shipped 10/22/26 · #ss-0004-ultra-cozy-winter",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Oct 23",
+          "items": [
+            {
+              "text": "SS0004 marketing samples (16 units)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "MKT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "isNew": false,
+          "recipient": "taylor",
+          "vendor": "SS",
+          "status": "delivered",
+          "trackingNumber": "878977062768",
+          "vendorLabel": "SS",
+          "recipientLabel": "Taylor",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Castle Rock, CO · Shipped 10/22/26 · #ss-0004-ultra-cozy-winter",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Oct 23",
+          "items": [
+            {
+              "text": "SS0004 marketing samples (8 units, Taylor & Steve)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "MKT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "isNew": false,
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "contentsLabel": "Contents:",
+          "note": "",
+          "vendor": "DGJ",
+          "vendorLabel": "DGJ",
+          "recipient": "other",
+          "recipientLabel": "Audra",
+          "status": "delivered",
+          "statusLabel": "Delivered",
+          "trackingNumber": "878018490158",
+          "routeText": "City of Industry, CA → American Fork, UT · Label created · #dgj-logistics",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Oct 23",
+          "items": [
+            {
+              "text": "JJ26096006-56B bulk (Fast Vessel)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Archived — rolled 10/30/26",
       "packages": [
