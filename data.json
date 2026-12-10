@@ -1,8 +1,268 @@
 {
-  "lastUpdated": "Updated Mon, Dec 7 · 8:46 AM MT · Ran in Claude's built-in browser (Chrome extension not connected). Slack: Vitality Production via connector (fedex/tracking/awb/sent since 11/22); Sunwin via browser ('sent' + 'fedex' since 11/22). Gmail scanned (last 15 days, no 404). FedEx refreshed (2 batches). 14 new active packages + 8 late-found already-delivered parcels added straight to archive; 17 rolled to archive (delivered before 11/30). T&A: 1 receive date logged (SW0088 Pulse Sculpt Accent Pant P4 → BA76 = 12/4/2026). Skipped: SW0089 Daydream Block Volley Short & V Pant PPs and SW0095 Pulse Mini Bra PP (no matching style/PO row), Academy Daydream Gather Longline & Daydream Pant PPS (rows 50/53 have no PO #), SS0006 Mockneck PP (receive already filled 11/30). 871460853886 skipped; UPS/DHL not re-checked. 6/2 & 8/5 parcels still 'Delivery updated', 7/24 still label only. DGJ0115 bulk (385238…) still label only.",
+  "lastUpdated": "Updated Thu, Dec 10 · 1:44 PM MT · Mid-week refresh (Slack + FedEx only; Gmail scan and T&A logging not run). Ran in Claude's built-in browser (Chrome extension not connected). Slack: Vitality Production via connector (fedex/tracking/awb/sent since 12/6); Sunwin via browser ('sent' + 'fedex' since 12/6). 6 new packages; DGJ0118 1st-round PPs + DGJ0128 dips added to 860094327922. FedEx tracking site returned errors for every number (retried, incl. single number), so statuses come from FedEx emails only: 860069068349 delivered 12/7; ETAs for 860142723327, 860119775289, 860143519921. All other in-transit statuses (incl. the 12/7 Sunwin/JL/marketing parcels) are as of Mon 12/7 and need re-checking. 3 rolled to archive (delivered before 12/3).",
   "groups": [
     {
-      "title": "DGJ — DGJ0135 Cloud II Vintage Sport P1/P2 protos (Denver, Dec 7)",
+      "title": "Sunwin — Dec 10 parcel: SW0089 TOPs + V Tank PP, SW0095 PPs, SW0085/SW0082 TOPs, Daydream webbing (Denver)",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "SW",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860164382503",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Alexa",
+          "statusLabel": "In Transit",
+          "routeText": "Shanghai → Denver, CO · Shipped 12/10/26 · #sunwin-general",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "SW0089 DAYDREAM V TANK, PP sample, Midnight Marl, size S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "SW0095 PULSE STRAPPY RACER BRA, DAYDREAM X BRA, DAYDREAM BLOCK PANT, DAYDREAM BLOCK VOLLEY SHORT, PP samples, XS & S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "SW0089 BASIS SCOOP LONG SLEEVE, TOP samples, S (Espresso/Midnight/Oxford/Wine)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "SW0089 BASIS SCOOP TEE, TOP samples, S (Espresso/Midnight/Wine; Oxford to follow next week)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "SW0089 FLOW CROP LONG SLEEVE, TOP samples, S (5 colors)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "SW0089 FLOW WRAP TOP, TOP samples, S (5 colors)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "SW0085 DAYDREAM DOUBLE CONTRAST VOLLEY SHORT & DOUBLE CONTRAST PANT, TOP samples, S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "SW0082 DAILY RIB BUTTERFLY CROP TANK, TOP sample, S, Snow",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "SW0089 Daydream webbing, correct color & quality (Midnight to follow next week)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "DGJ — DGJ0125 Stripe Jersey Play Tee P5 (brushed hand feel approval, Dec 9)",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860142723327",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "statusLabel": "In Transit",
+          "routeText": "Dongguan → Denver, CO · Shipped 12/9/26 · #dgj-0125-coastal-lines-cloud-refresh",
+          "etaType": "eta",
+          "etaText": "Mon, Dec 14",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0125 STRIPE JERSEY PLAY TEE, P5 sample (brushed; collar rib & embroidery color incorrect) — hand feel approval unlocks DGJ0118 bulk brushing",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P5"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "DGJ — DGJ0118 Crinkle Track Jacket PP, sent early (Alexa, Esther, Dec 8)",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860119775289",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "statusLabel": "In Transit",
+          "routeText": "Dongguan → Denver, CO · Shipped 12/8/26 · #dgj-0118-cloud-spring",
+          "etaType": "eta",
+          "etaText": "Fri, Dec 11",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0118 CRINKLE TRACK JACKET, PP sample (White Polka Dot S, 6 3/8\" pocket; Harbor XS & S, 6\" pocket)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "esther",
+          "vendor": "DGJ",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860119894563",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Esther",
+          "statusLabel": "In Transit",
+          "routeText": "Dongguan → El Cerrito, CA · Shipped 12/8/26 · #dgj-0118-cloud-spring",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0118 CRINKLE TRACK JACKET, PP sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "SS — SS0007 Ultra Cozy Vday marketing samples to Julia & Alexandra (Dec 10)",
+      "packages": [
+        {
+          "recipient": "other",
+          "vendor": "SS",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860143591398",
+          "vendorLabel": "Sun Shine (SS)",
+          "recipientLabel": "Julia",
+          "statusLabel": "In Transit",
+          "routeText": "Xinhui → Costa Mesa, CA · Pickup 12/10/26 · #ss-0007-vday-ultra-cozy",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "SS0007 Ultra Cozy Relaxed Hoodie & Jogger, Fiery, XS & S (photoset)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "MKTG"
+                }
+              ]
+            }
+          ],
+          "note": "Freya expects delivery by end of Fri 12/11; Audra needs it by 12/15.",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "SS",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860143519921",
+          "vendorLabel": "Sun Shine (SS)",
+          "recipientLabel": "Alexandra",
+          "statusLabel": "In Transit",
+          "routeText": "Xinhui → Toronto, ON · Pickup 12/10/26 · #ss-0007-vday-ultra-cozy",
+          "etaType": "eta",
+          "etaText": "Mon, Dec 14",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "SS0007 Ultra Cozy Relaxed Hoodie & Jogger, Fiery, XS & S (photoset)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "MKTG"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "DGJ — Dec 7 parcel: DGJ0135 P1/P2 protos + DGJ0118 1st-round PPs + DGJ0128 round-2 dips (Denver)",
       "packages": [
         {
           "recipient": "alexa",
@@ -14,7 +274,7 @@
           "vendorLabel": "DGJ",
           "recipientLabel": "Alexa",
           "statusLabel": "In Transit",
-          "routeText": "Dongguan → Denver, CO · Shipped 12/7/26 · #dgj-0135-cloud-ii-vintage-sport",
+          "routeText": "Dongguan → Denver, CO · Shipped 12/7/26 · #dgj-0135-cloud-ii-vintage-sport / #dgj-0118-cloud-spring",
           "etaType": "eta",
           "etaText": "Thu, Dec 10",
           "contentsLabel": "Contents:",
@@ -81,10 +341,64 @@
                   "label": "P1"
                 }
               ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II CONTRAST POCKET VOLLEY SHORT, PP sample, Midnight XS & S; Sagewood S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II CONTRAST POCKET PANT, PP sample, Sagewood XS & S; Midnight S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II SPORT HEADBAND, PP sample, Midnight",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II STREAM TANK, PP sample, Midnight S; Snow XS & S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II V PLUNGE BRA, PP sample, Midnight S; Sagewood S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0128 round-2 lab dips — Avocado, Chambray",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -162,7 +476,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         },
         {
           "recipient": "esther",
@@ -190,7 +504,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         },
         {
           "recipient": "taylor",
@@ -218,7 +532,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -228,16 +542,16 @@
         {
           "recipient": "alexa",
           "vendor": "JL",
-          "status": "onway",
+          "status": "delivered",
           "isDupCompanion": false,
           "carrier": "FedEx",
           "trackingNumber": "860069068349",
           "vendorLabel": "Jinlin (JL)",
           "recipientLabel": "Alexa",
-          "statusLabel": "In Transit",
+          "statusLabel": "Delivered",
           "routeText": "Cixi → Denver, CO · Shipped 12/4/26 · Gmail (JLCH100-410 - Stripes)",
-          "etaType": "eta",
-          "etaText": "Mon, Dec 7",
+          "etaType": "delivered",
+          "etaText": "Delivered Mon, Dec 7",
           "contentsLabel": "Contents:",
           "items": [
             {
@@ -260,7 +574,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -293,7 +607,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         },
         {
           "recipient": "other",
@@ -321,7 +635,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -408,49 +722,7 @@
             }
           ],
           "note": "",
-          "isNew": true
-        }
-      ]
-    },
-    {
-      "title": "Sunwin — Nov 30 parcel: remake Flow bulk lot + Accelerate/Daydream bulk lots (Denver)",
-      "packages": [
-        {
-          "recipient": "alexa",
-          "vendor": "SW",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "880212890145",
-          "vendorLabel": "Sunwin",
-          "recipientLabel": "Alexa",
-          "statusLabel": "Delivered",
-          "routeText": "Shanghai → Denver, CO · Shipped 11/30/26 · #sunwin-general",
-          "etaType": "delivered",
-          "etaText": "Delivered Wed, Dec 2",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "SW0088 / SW0090 Flow remake bulk lot (previous bulk fabric had issue)",
-              "tags": [
-                {
-                  "type": "bulk",
-                  "label": "BULK"
-                }
-              ]
-            },
-            {
-              "text": "Academy Accelerate / SW0094 Daydream / SW0095 Daydream bulk lots",
-              "tags": [
-                {
-                  "type": "bulk",
-                  "label": "BULK"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -501,7 +773,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         },
         {
           "recipient": "other",
@@ -529,140 +801,7 @@
             }
           ],
           "note": "",
-          "isNew": true
-        }
-      ]
-    },
-    {
-      "title": "DGJ — Nov 25 parcels: DGJ0113/0115/0116/0123/0114 TOPs + DGJ0135/0126 lab dips (Alexa, Taylor)",
-      "packages": [
-        {
-          "recipient": "alexa",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "880183141722",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Alexa",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Denver, CO · Shipped 11/25/26 · #dgj-0115-cloud-reset / #dgj-0135-cloud-ii-vintage-sport",
-          "etaType": "delivered",
-          "etaText": "Delivered Mon, Nov 30",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "All DGJ0115 TOP samples",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "TOP"
-                }
-              ]
-            },
-            {
-              "text": "All DGJ0116 TOP samples",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "TOP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0123 Hunter Stripe & Skylight Stripe Cloud II Sport Head TOP samples",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "TOP"
-                }
-              ]
-            },
-            {
-              "text": "All DGJ0113 TOP samples",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "TOP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0114 Pine Gingham Cloud II Classic Tank TOP sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "TOP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0135 Cloud II lab dips (no Baby’s Breath)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0126 Cloud II lab dip — Frozen Fjord 15-3917 TCX",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "New cotton fabric",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": true
-        },
-        {
-          "recipient": "taylor",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "880183425253",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Taylor",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Castle Rock, CO · Shipped 11/25/26 · #dgj-0115-cloud-reset",
-          "etaType": "delivered",
-          "etaText": "Delivered Tue, Dec 1",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "DGJ0135 Cloud II lab dips",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0126 Cloud II lab dip — Frozen Fjord 15-3917 TCX",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -695,7 +834,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -1401,6 +1540,176 @@
     }
   ],
   "archivedGroups": [
+    {
+      "title": "Archived — rolled 12/10/26",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "SW",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "880212890145",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Alexa",
+          "statusLabel": "Delivered",
+          "routeText": "Shanghai → Denver, CO · Shipped 11/30/26 · #sunwin-general",
+          "etaType": "delivered",
+          "etaText": "Delivered Wed, Dec 2",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "SW0088 / SW0090 Flow remake bulk lot (previous bulk fabric had issue)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            },
+            {
+              "text": "Academy Accelerate / SW0094 Daydream / SW0095 Daydream bulk lots",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "880183141722",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Denver, CO · Shipped 11/25/26 · #dgj-0115-cloud-reset / #dgj-0135-cloud-ii-vintage-sport",
+          "etaType": "delivered",
+          "etaText": "Delivered Mon, Nov 30",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "All DGJ0115 TOP samples",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "All DGJ0116 TOP samples",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0123 Hunter Stripe & Skylight Stripe Cloud II Sport Head TOP samples",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "All DGJ0113 TOP samples",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0114 Pine Gingham Cloud II Classic Tank TOP sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "TOP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0135 Cloud II lab dips (no Baby’s Breath)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0126 Cloud II lab dip — Frozen Fjord 15-3917 TCX",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "New cotton fabric",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "taylor",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "880183425253",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Taylor",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Castle Rock, CO · Shipped 11/25/26 · #dgj-0115-cloud-reset",
+          "etaType": "delivered",
+          "etaText": "Delivered Tue, Dec 1",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0135 Cloud II lab dips",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0126 Cloud II lab dip — Frozen Fjord 15-3917 TCX",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        }
+      ]
+    },
     {
       "title": "Archived — rolled 12/7/26",
       "packages": [
