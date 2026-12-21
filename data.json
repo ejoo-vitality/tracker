@@ -1,6 +1,450 @@
 {
-  "lastUpdated": "Updated Wed, Dec 16 · 2:00 PM MT · On-demand refresh. Ran in Claude's built-in browser (Chrome extension not connected). Slack: Vitality Production via connector and Sunwin via browser (fedex/tracking/awb/sent since 12/12); Gmail scanned (3 days, nothing new). FedEx tracking worked; DHL not tracked. 3 Sunwin parcels (Dec 15) + DGJ DHL dips to Taylor added; DGJ Dec 14 parcels enriched with DGJ0118/0121/0128 samples and lab dips. Esther's Sunwin knitdown is going to Brea, CA (holiday address). DGJ0118 Harbor Polka Dot and DGJ0121 Snapdragon PPs expected to ship Thu 12/17.",
+  "lastUpdated": "Updated Mon, Dec 21 · 8:55 AM MT · Weekly refresh. Ran in Claude's built-in browser (Chrome extension not connected). Slack: Vitality Production via connector and Sunwin via browser (fedex/tracking/awb/sent since 12/13); Gmail scanned (8 days). FedEx tracking worked; DHL/UPS not tracked. Added DGJ Dec 17 PPs (Alexa, Esther in Brea), Sunwin Dec 18 Daydream bulk lot + LDs (incl. new recipient Michelle Godbout, NYC), Talon zipper pullers, Denver outbound swatches (Esther, Jinlin), and the DGJ0116/0123/0124 bulk (366 cartons, fast vessel 12/23). T&A: 17 receive dates logged in MASTER T&A - 2027 (dropdowns + colors restored).",
   "groups": [
+    {
+      "title": "DGJ — DGJ0116 Cloud Vday + DGJ0123 Coastal Lines Reorder + DGJ0124 NOS (PL 1) bulk, 366 cartons, fast vessel 12/23 (AWBs Dec 20)",
+      "packages": [
+        {
+          "recipient": "other",
+          "vendor": "DGJ",
+          "status": "label",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "387084893631",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "statusLabel": "Label Created",
+          "routeText": "City of Industry, CA → American Fork, UT · Ground · AWBs issued 12/20/26 (fast vessel departs 12/23) · #dgj-logistics",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0116 / DGJ0123 / DGJ0124 bulk (JJ26126001-69 cartons, multi-piece; 366 cartons total)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "DGJ",
+          "status": "label",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "387085007817",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "statusLabel": "Label Created",
+          "routeText": "City of Industry, CA → American Fork, UT · Ground · AWBs issued 12/20/26 (fast vessel departs 12/23) · #dgj-logistics",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0116 / DGJ0123 / DGJ0124 bulk (JJ26126003-47 cartons, multi-piece; 366 cartons total)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "DGJ",
+          "status": "label",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "387084946742",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "statusLabel": "Label Created",
+          "routeText": "City of Industry, CA → American Fork, UT · Ground · AWBs issued 12/20/26 (fast vessel departs 12/23) · #dgj-logistics",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0116 / DGJ0123 / DGJ0124 bulk (JJ26126002-76 cartons, multi-piece; 366 cartons total)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "DGJ",
+          "status": "label",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "387085102119",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "statusLabel": "Label Created",
+          "routeText": "City of Industry, CA → American Fork, UT · Ground · AWBs issued 12/20/26 (fast vessel departs 12/23) · #dgj-logistics",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0116 / DGJ0123 / DGJ0124 bulk (JJ26126004-67 cartons, multi-piece; 366 cartons total)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "DGJ",
+          "status": "label",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "387085283983",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "statusLabel": "Label Created",
+          "routeText": "City of Industry, CA → American Fork, UT · Ground · AWBs issued 12/20/26 (fast vessel departs 12/23) · #dgj-logistics",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0116 / DGJ0123 / DGJ0124 bulk (JJ26126005-73 cartons, multi-piece; 366 cartons total)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "DGJ",
+          "status": "label",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "387085221415",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "statusLabel": "Label Created",
+          "routeText": "City of Industry, CA → American Fork, UT · Ground · AWBs issued 12/20/26 (fast vessel departs 12/23) · #dgj-logistics",
+          "etaType": "tba",
+          "etaText": "TBA",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0116 / DGJ0123 / DGJ0124 bulk (JJ26126006-34 cartons, multi-piece; 366 cartons total)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "Sunwin — Dec 18 parcels: SW0092 Daydream bulk lot + Academy Daydream/Flow/Accelerate LDs (Alexa, Esther in Brea, Michelle Godbout NYC)",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "SW",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860311355730",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Alexa",
+          "statusLabel": "In Transit",
+          "routeText": "Shanghai → Denver, CO · Shipped 12/18/26 · #sunwin-general",
+          "etaType": "eta",
+          "etaText": "Mon, Dec 21",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "Bulk lot SW0092 Daydream",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            },
+            {
+              "text": "Academy Daydream / Daydream trim lab dips",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "esther",
+          "vendor": "SW",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860311367126",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Esther (Brea, CA)",
+          "statusLabel": "In Transit",
+          "routeText": "Shanghai → Brea, CA · Shipped 12/18/26 · #sunwin-general",
+          "etaType": "eta",
+          "etaText": "Mon, Dec 21",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "Academy Daydream / Daydream trim lab dips",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "SW",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860311411001",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Michelle Godbout (New York, NY)",
+          "statusLabel": "Delivered",
+          "routeText": "Shanghai → New York City, NY · Shipped 12/18/26 · #sunwin-general",
+          "etaType": "delivered",
+          "etaText": "Delivered Mon, Dec 21",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "Academy Daydream / Daydream trim / Academy Flow / Academy Accelerate lab dips",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "New recipient — not on the recipient list",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "DGJ — Dec 17 parcels: DGJ0122 Prime Train Short V2 Torch PP + remaining PPs (Alexa, Esther in Brea)",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860287825570",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "statusLabel": "In Transit",
+          "routeText": "Dongguan → Denver, CO · Shipped 12/17/26 · #dgj-0118-cloud-spring",
+          "etaType": "eta",
+          "etaText": "Mon, Dec 21",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0122 PRIME TRAIN SHORT 5\" V2, PP sample, Torch",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "Kayla's remaining PP samples (per 12/15 report: DGJ0118 Harbor Polka Dot & DGJ0121 Snapdragon PPs; not itemized in Slack)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "esther",
+          "vendor": "DGJ",
+          "status": "onway",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860287972671",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Esther (Brea, CA)",
+          "statusLabel": "In Transit",
+          "routeText": "Dongguan → Brea, CA · Shipped 12/17/26 · #dgj-0118-cloud-spring",
+          "etaType": "eta",
+          "etaText": "Mon, Dec 21",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "Remaining PP samples (Prime Train Short V2 Torch / Kayla's remaining PPs; not itemized in Slack)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "Talon — VITALITY logo jacquard zipper pullers + Amparo Blue invisible zipper (Dec 17)",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "TAL",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860306195474",
+          "vendorLabel": "Talon",
+          "recipientLabel": "Alexa",
+          "statusLabel": "Delivered",
+          "routeText": "Woodland Hills, CA → Denver, CO · Shipped 12/17/26 · Gmail (SAMPLES SENT TODAY 12-17-26)",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Dec 18",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "VITZPP26A0020–0025 VITALITY logo jacquard zipper pullers: Shaved Chocolate/Lilas, Lilas/Shaved Chocolate, Tulipwood/Shaved Chocolate, Odyssey Gray/Grisaille, Odyssey Gray/Vanilla Ice, Winery/Chocolate Plum",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "SPI# 651226 #3 invisible lace zipper 6\", Amparo Blue 18-3945 TCX (5 pcs)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
+    {
+      "title": "Outbound from Denver — wine heather swatch to Esther; cotton jersey sample to Jinlin (Dec 16)",
+      "packages": [
+        {
+          "recipient": "esther",
+          "vendor": "VIT",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860280559440",
+          "vendorLabel": "Vitality (outbound)",
+          "recipientLabel": "Esther",
+          "statusLabel": "Delivered",
+          "routeText": "Denver, CO → El Cerrito, CA · Shipped 12/16/26 · Slack DM",
+          "etaType": "delivered",
+          "etaText": "Delivered Sat, Dec 19",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "Wine heather swatch (for color chart)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        },
+        {
+          "recipient": "other",
+          "vendor": "VIT",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860280497780",
+          "vendorLabel": "Vitality (outbound)",
+          "recipientLabel": "Jinlin (Ben)",
+          "statusLabel": "Delivered",
+          "routeText": "Denver, CO → Ningbo · Shipped 12/16/26 · Gmail (Cotton Jersey)",
+          "etaType": "delivered",
+          "etaText": "Delivered Mon, Dec 21",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "Cotton jersey fabric sample (91% cotton / 9% spandex) — Jinlin asking for next steps",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": true
+        }
+      ]
+    },
     {
       "title": "Sunwin — Dec 15 parcels: SW0095/SW0090 PPs, SW0088 Pulse P3 & PPs, TOPs + LDs/bulk lots (Alexa); SW0101 knitdowns to Esther (Brea, CA) & Taylor",
       "packages": [
@@ -111,21 +555,21 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         },
         {
           "recipient": "esther",
           "vendor": "SW",
-          "status": "onway",
+          "status": "delivered",
           "isDupCompanion": false,
           "carrier": "FedEx",
           "trackingNumber": "860241333600",
           "vendorLabel": "Sunwin",
           "recipientLabel": "Esther (Brea, CA)",
-          "statusLabel": "In Transit",
+          "statusLabel": "Delivered",
           "routeText": "Shanghai → Brea, CA · Shipped 12/15/26 · #sunwin-general",
-          "etaType": "eta",
-          "etaText": "Fri, Dec 18",
+          "etaType": "delivered",
+          "etaText": "Delivered Thu, Dec 17",
           "contentsLabel": "Contents:",
           "items": [
             {
@@ -148,21 +592,21 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         },
         {
           "recipient": "taylor",
           "vendor": "SW",
-          "status": "onway",
+          "status": "delivered",
           "isDupCompanion": false,
           "carrier": "FedEx",
           "trackingNumber": "860241304338",
           "vendorLabel": "Sunwin",
           "recipientLabel": "Taylor",
-          "statusLabel": "In Transit",
+          "statusLabel": "Delivered",
           "routeText": "Shanghai → Castle Rock, CO · Shipped 12/15/26 · #sunwin-general",
-          "etaType": "eta",
-          "etaText": "Fri, Dec 18",
+          "etaType": "delivered",
+          "etaText": "Delivered Thu, Dec 17",
           "contentsLabel": "Contents:",
           "items": [
             {
@@ -176,7 +620,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -209,7 +653,7 @@
             }
           ],
           "note": "",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -219,16 +663,16 @@
         {
           "recipient": "alexa",
           "vendor": "DGJ",
-          "status": "onway",
+          "status": "delivered",
           "isDupCompanion": false,
           "carrier": "FedEx",
           "trackingNumber": "860214083006",
           "vendorLabel": "DGJ",
           "recipientLabel": "Alexa",
-          "statusLabel": "In Transit",
+          "statusLabel": "Delivered",
           "routeText": "Dongguan → Denver, CO · Shipped 12/14/26 · #dgj-0118-cloud-spring / #dgj-0121 / #dgj-0128 / #dgj-0138",
-          "etaType": "eta",
-          "etaText": "Thu, Dec 17",
+          "etaType": "delivered",
+          "etaText": "Delivered Thu, Dec 17",
           "contentsLabel": "Contents:",
           "items": [
             {
@@ -481,16 +925,16 @@
         {
           "recipient": "esther",
           "vendor": "DGJ",
-          "status": "onway",
+          "status": "delivered",
           "isDupCompanion": false,
           "carrier": "FedEx",
           "trackingNumber": "860214158122",
           "vendorLabel": "DGJ",
           "recipientLabel": "Esther",
-          "statusLabel": "In Transit",
+          "statusLabel": "Delivered",
           "routeText": "Dongguan → El Cerrito, CA · Shipped 12/14/26 · #dgj-0118-cloud-spring / #dgj-0121 / #dgj-0128 / #dgj-0138",
-          "etaType": "eta",
-          "etaText": "Thu, Dec 17",
+          "etaType": "delivered",
+          "etaText": "Delivered Thu, Dec 17",
           "contentsLabel": "Contents:",
           "items": [
             {
@@ -684,48 +1128,6 @@
       ]
     },
     {
-      "title": "Talon — Flowerland logo tapes, Amparo Blue & Avocado Oil (Dec 10)",
-      "packages": [
-        {
-          "recipient": "alexa",
-          "vendor": "TAL",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860181365411",
-          "vendorLabel": "Talon",
-          "recipientLabel": "Alexa",
-          "statusLabel": "Delivered",
-          "routeText": "Woodland Hills, CA → Denver, CO · Shipped 12/10/26 · Gmail (FLOWERLAND TRIMS)",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Dec 11",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "VITYLT26A0029 1.25\" VITALITY logo tape, DTM Amparo Blue (18-3945 TCX)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "VITYLT26A0018 1.25\" VITALITY logo tape, DTM Avocado Oil (16-0640 TCX)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        }
-      ]
-    },
-    {
       "title": "Sunwin — Dec 10 parcel: SW0089 TOPs + V Tank PP, SW0095 PPs, SW0085/SW0082 TOPs, Daydream webbing (Denver)",
       "packages": [
         {
@@ -831,100 +1233,6 @@
       ]
     },
     {
-      "title": "DGJ — DGJ0125 Stripe Jersey Play Tee P5 (brushed hand feel approval, Dec 9)",
-      "packages": [
-        {
-          "recipient": "alexa",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860142723327",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Alexa",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Denver, CO · Shipped 12/9/26 · #dgj-0125-coastal-lines-cloud-refresh",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Dec 11",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "DGJ0125 STRIPE JERSEY PLAY TEE, P5 sample (brushed; collar rib & embroidery color incorrect) — hand feel approval unlocks DGJ0118 bulk brushing",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P5"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        }
-      ]
-    },
-    {
-      "title": "DGJ — DGJ0118 Crinkle Track Jacket PP, sent early (Alexa, Esther, Dec 8)",
-      "packages": [
-        {
-          "recipient": "alexa",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860119775289",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Alexa",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Denver, CO · Shipped 12/8/26 · #dgj-0118-cloud-spring",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Dec 11",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "DGJ0118 CRINKLE TRACK JACKET, PP sample (White Polka Dot S, 6 3/8\" pocket; Harbor XS & S, 6\" pocket)",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        },
-        {
-          "recipient": "esther",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860119894563",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Esther",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → El Cerrito, CA · Shipped 12/8/26 · #dgj-0118-cloud-spring",
-          "etaType": "delivered",
-          "etaText": "Delivered Thu, Dec 10",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "DGJ0118 CRINKLE TRACK JACKET, PP sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        }
-      ]
-    },
-    {
       "title": "SS — SS0007 Ultra Cozy Vday marketing samples to Julia & Alexandra (Dec 10)",
       "packages": [
         {
@@ -953,287 +1261,6 @@
             }
           ],
           "note": "Freya expects delivery by end of Fri 12/11; Audra needs it by 12/15.",
-          "isNew": false
-        },
-        {
-          "recipient": "other",
-          "vendor": "SS",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860143519921",
-          "vendorLabel": "Sun Shine (SS)",
-          "recipientLabel": "Alexandra",
-          "statusLabel": "Delivered",
-          "routeText": "Xinhui → Toronto, ON · Pickup 12/10/26 · #ss-0007-vday-ultra-cozy",
-          "etaType": "delivered",
-          "etaText": "Delivered Sat, Dec 12",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "SS0007 Ultra Cozy Relaxed Hoodie & Jogger, Fiery, XS & S (photoset)",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "MKTG"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        }
-      ]
-    },
-    {
-      "title": "DGJ — Dec 7 parcel: DGJ0135 P1/P2 protos + DGJ0118 1st-round PPs + DGJ0128 round-2 dips (Denver)",
-      "packages": [
-        {
-          "recipient": "alexa",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860094327922",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Alexa",
-          "statusLabel": "Delivered",
-          "routeText": "Dongguan → Denver, CO · Shipped 12/7/26 · #dgj-0135-cloud-ii-vintage-sport / #dgj-0118-cloud-spring",
-          "etaType": "delivered",
-          "etaText": "Delivered Thu, Dec 10",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "DGJ0135 CLOUD II YARN DYE PANT, P2 sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P2"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0135 COTTON PANT, P2 sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P2"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0135 CLOUD II LAYERED STRAIGHT TANK, P1 sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0135 CLOUD II VOLLEY SHORT - TWIN, P1 sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0135 CLOUD II PANT - TWIN, P1 sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0135 CLOUD II CULOTTE PANT, P1 sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0135 CLOUD II TWIN BRA, P1 sample",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "P1"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0118 CLOUD II CONTRAST POCKET VOLLEY SHORT, PP sample, Midnight XS & S; Sagewood S",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0118 CLOUD II CONTRAST POCKET PANT, PP sample, Sagewood XS & S; Midnight S",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0118 CLOUD II SPORT HEADBAND, PP sample, Midnight",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0118 CLOUD II STREAM TANK, PP sample, Midnight S; Snow XS & S",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0118 CLOUD II V PLUNGE BRA, PP sample, Midnight S; Sagewood S",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "PP"
-                }
-              ]
-            },
-            {
-              "text": "DGJ0128 round-2 lab dips — Avocado, Chambray",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        }
-      ]
-    },
-    {
-      "title": "Sunwin — SW0082 Rib + SW0089 Flow/Basis marketing samples to Julia & Alexandra (Dec 4)",
-      "packages": [
-        {
-          "recipient": "other",
-          "vendor": "SW",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860071483523",
-          "vendorLabel": "Sunwin",
-          "recipientLabel": "Alexandra",
-          "statusLabel": "Delivered",
-          "routeText": "Shanghai → Toronto, ON · Shipped 12/4/26 · #sw-marketing-samples",
-          "etaType": "delivered",
-          "etaText": "Delivered Thu, Dec 10",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "SW0082 Rib + SW0089 Flow & Basis marketing samples",
-              "tags": [
-                {
-                  "type": "sample",
-                  "label": "MKTG"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        }
-      ]
-    },
-    {
-      "title": "Outbound from Denver — reference samples to DGJ & SS (Dec 3–4)",
-      "packages": [
-        {
-          "recipient": "other",
-          "vendor": "VIT",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860060603650",
-          "vendorLabel": "Vitality (outbound)",
-          "recipientLabel": "DGJ (Derek)",
-          "statusLabel": "Delivered",
-          "routeText": "Denver, CO → Dongguan · Shipped 12/4/26 · #dgj-0138-cloud-ii-fall-2027",
-          "etaType": "delivered",
-          "etaText": "Delivered Wed, Dec 9",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "2 reference sweater samples (source fabric off red sample)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "Washed jersey + rib reference fabric (also wash standard)",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            },
-            {
-              "text": "Lining quality reference for active dress",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        },
-        {
-          "recipient": "other",
-          "vendor": "VIT",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "860060990977",
-          "vendorLabel": "Vitality (outbound)",
-          "recipientLabel": "SS (Freya)",
-          "statusLabel": "Delivered",
-          "routeText": "Denver, CO → Xinhui · Shipped 12/4/26 · #ss-general",
-          "etaType": "delivered",
-          "etaText": "Delivered Wed, Dec 9",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "Ultra Cozy pre-development reference sample",
-              "tags": [
-                {
-                  "type": "submit",
-                  "label": "SUBMIT"
-                }
-              ]
-            }
-          ],
-          "note": "",
           "isNew": false
         }
       ]
@@ -1319,34 +1346,6 @@
           "items": [
             {
               "text": "DGJ0115 bulk (JJ26116003-54 cartons, multi-piece; 195 cartons total)",
-              "tags": [
-                {
-                  "type": "bulk",
-                  "label": "BULK"
-                }
-              ]
-            }
-          ],
-          "note": "",
-          "isNew": false
-        },
-        {
-          "recipient": "other",
-          "vendor": "DGJ",
-          "status": "delivered",
-          "isDupCompanion": false,
-          "carrier": "FedEx",
-          "trackingNumber": "385238861640",
-          "vendorLabel": "DGJ",
-          "recipientLabel": "Audra / warehouse",
-          "statusLabel": "Delivered",
-          "routeText": "City of Industry, CA → American Fork, UT · Ground · Shipped 12/9/26 · #dgj-logistics",
-          "etaType": "delivered",
-          "etaText": "Delivered Fri, Dec 11",
-          "contentsLabel": "Contents:",
-          "items": [
-            {
-              "text": "DGJ0115 bulk (JJ26116003-70 cartons, multi-piece; 195 cartons total)",
               "tags": [
                 {
                   "type": "bulk",
@@ -1940,6 +1939,426 @@
     }
   ],
   "archivedGroups": [
+    {
+      "title": "Archived — rolled 12/21/26",
+      "packages": [
+        {
+          "recipient": "alexa",
+          "vendor": "TAL",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860181365411",
+          "vendorLabel": "Talon",
+          "recipientLabel": "Alexa",
+          "statusLabel": "Delivered",
+          "routeText": "Woodland Hills, CA → Denver, CO · Shipped 12/10/26 · Gmail (FLOWERLAND TRIMS)",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Dec 11",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "VITYLT26A0029 1.25\" VITALITY logo tape, DTM Amparo Blue (18-3945 TCX)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "VITYLT26A0018 1.25\" VITALITY logo tape, DTM Avocado Oil (16-0640 TCX)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860142723327",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Denver, CO · Shipped 12/9/26 · #dgj-0125-coastal-lines-cloud-refresh",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Dec 11",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0125 STRIPE JERSEY PLAY TEE, P5 sample (brushed; collar rib & embroidery color incorrect) — hand feel approval unlocks DGJ0118 bulk brushing",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P5"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860119775289",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Denver, CO · Shipped 12/8/26 · #dgj-0118-cloud-spring",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Dec 11",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0118 CRINKLE TRACK JACKET, PP sample (White Polka Dot S, 6 3/8\" pocket; Harbor XS & S, 6\" pocket)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "esther",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860119894563",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Esther",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → El Cerrito, CA · Shipped 12/8/26 · #dgj-0118-cloud-spring",
+          "etaType": "delivered",
+          "etaText": "Delivered Thu, Dec 10",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0118 CRINKLE TRACK JACKET, PP sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "other",
+          "vendor": "SS",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860143519921",
+          "vendorLabel": "Sun Shine (SS)",
+          "recipientLabel": "Alexandra",
+          "statusLabel": "Delivered",
+          "routeText": "Xinhui → Toronto, ON · Pickup 12/10/26 · #ss-0007-vday-ultra-cozy",
+          "etaType": "delivered",
+          "etaText": "Delivered Sat, Dec 12",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "SS0007 Ultra Cozy Relaxed Hoodie & Jogger, Fiery, XS & S (photoset)",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "MKTG"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "alexa",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860094327922",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Alexa",
+          "statusLabel": "Delivered",
+          "routeText": "Dongguan → Denver, CO · Shipped 12/7/26 · #dgj-0135-cloud-ii-vintage-sport / #dgj-0118-cloud-spring",
+          "etaType": "delivered",
+          "etaText": "Delivered Thu, Dec 10",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0135 CLOUD II YARN DYE PANT, P2 sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P2"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0135 COTTON PANT, P2 sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P2"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0135 CLOUD II LAYERED STRAIGHT TANK, P1 sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0135 CLOUD II VOLLEY SHORT - TWIN, P1 sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0135 CLOUD II PANT - TWIN, P1 sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0135 CLOUD II CULOTTE PANT, P1 sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0135 CLOUD II TWIN BRA, P1 sample",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "P1"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II CONTRAST POCKET VOLLEY SHORT, PP sample, Midnight XS & S; Sagewood S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II CONTRAST POCKET PANT, PP sample, Sagewood XS & S; Midnight S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II SPORT HEADBAND, PP sample, Midnight",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II STREAM TANK, PP sample, Midnight S; Snow XS & S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0118 CLOUD II V PLUNGE BRA, PP sample, Midnight S; Sagewood S",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "PP"
+                }
+              ]
+            },
+            {
+              "text": "DGJ0128 round-2 lab dips — Avocado, Chambray",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "other",
+          "vendor": "SW",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860071483523",
+          "vendorLabel": "Sunwin",
+          "recipientLabel": "Alexandra",
+          "statusLabel": "Delivered",
+          "routeText": "Shanghai → Toronto, ON · Shipped 12/4/26 · #sw-marketing-samples",
+          "etaType": "delivered",
+          "etaText": "Delivered Thu, Dec 10",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "SW0082 Rib + SW0089 Flow & Basis marketing samples",
+              "tags": [
+                {
+                  "type": "sample",
+                  "label": "MKTG"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "other",
+          "vendor": "VIT",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860060603650",
+          "vendorLabel": "Vitality (outbound)",
+          "recipientLabel": "DGJ (Derek)",
+          "statusLabel": "Delivered",
+          "routeText": "Denver, CO → Dongguan · Shipped 12/4/26 · #dgj-0138-cloud-ii-fall-2027",
+          "etaType": "delivered",
+          "etaText": "Delivered Wed, Dec 9",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "2 reference sweater samples (source fabric off red sample)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "Washed jersey + rib reference fabric (also wash standard)",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            },
+            {
+              "text": "Lining quality reference for active dress",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "other",
+          "vendor": "VIT",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "860060990977",
+          "vendorLabel": "Vitality (outbound)",
+          "recipientLabel": "SS (Freya)",
+          "statusLabel": "Delivered",
+          "routeText": "Denver, CO → Xinhui · Shipped 12/4/26 · #ss-general",
+          "etaType": "delivered",
+          "etaText": "Delivered Wed, Dec 9",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "Ultra Cozy pre-development reference sample",
+              "tags": [
+                {
+                  "type": "submit",
+                  "label": "SUBMIT"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        },
+        {
+          "recipient": "other",
+          "vendor": "DGJ",
+          "status": "delivered",
+          "isDupCompanion": false,
+          "carrier": "FedEx",
+          "trackingNumber": "385238861640",
+          "vendorLabel": "DGJ",
+          "recipientLabel": "Audra / warehouse",
+          "statusLabel": "Delivered",
+          "routeText": "City of Industry, CA → American Fork, UT · Ground · Shipped 12/9/26 · #dgj-logistics",
+          "etaType": "delivered",
+          "etaText": "Delivered Fri, Dec 11",
+          "contentsLabel": "Contents:",
+          "items": [
+            {
+              "text": "DGJ0115 bulk (JJ26116003-70 cartons, multi-piece; 195 cartons total)",
+              "tags": [
+                {
+                  "type": "bulk",
+                  "label": "BULK"
+                }
+              ]
+            }
+          ],
+          "note": "",
+          "isNew": false
+        }
+      ]
+    },
     {
       "title": "Archived — rolled 12/16/26",
       "packages": [
